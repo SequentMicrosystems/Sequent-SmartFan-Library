@@ -1,0 +1,16 @@
+SM_SMARTFAN	KEYWORD1
+begin	KEYWORD2
+isAlive	KEYWORD2
+isHwV4	KEYWORD2
+readFirmwareVersion	KEYWORD2
+readHardwareVersion	KEYWORD2
+readLedBlink	KEYWORD2
+readPower	KEYWORD2
+readSafetyTemp	KEYWORD2
+readStopRemaining	KEYWORD2
+readTemperature	KEYWORD2
+setEnablePin	KEYWORD2
+writeLedBlink	KEYWORD2
+writePower	KEYWORD2
+writeSafetyTemp	KEYWORD2
+writeStopTime	KEYWORD2
